@@ -1,0 +1,6 @@
+{
+"water":{"name":"Водоснабжение","code":"14-06-001-08","thousand_per_km":6840.03,"factor":0.92,"analogue":"ПЭ 160 мм, глубина 2 м","url":"https://meganorm.ru/mega_doc/norm_update_01052026/normativy/0/ntss_81-02-14-2026_ukrupnennye_normativy_tseny_stroitelstva.html"},
+"sewer":{"name":"Канализация","code":"14-07-001-06","thousand_per_km":7852.43,"factor":0.92,"analogue":"ПЭ 200 мм, глубина 3 м","url":"https://meganorm.ru/mega_doc/norm_update_01052026/normativy/0/ntss_81-02-14-2026_ukrupnennye_normativy_tseny_stroitelstva.html"},
+"heat":{"name":"Теплоснабжение","code":"13-01-001-04","thousand_per_km":20406.65,"factor":0.92,"analogue":"Сталь 150 мм, две нитки, бесканально","url":"https://meganorm.ru/mega_doc/norm_update_01052026/normativy/0/ntss_81-02-13-2026_ukrupnennye_normativy_tseny_stroitelstva.html"},
+"power":{"name":"Электроснабжение","code":"12-03-003-05","thousand_per_km":5165.41,"factor":0.94,"analogue":"Кабель 10 кВ, две цепи, 120 мм²","url":"https://meganorm.ru/mega_doc/norm_update_01062026/normativy/0/ntss_81-02-12-2026_ukrupnennye_normativy_tseny_stroitelstva.html"}
+}
