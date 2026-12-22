@@ -1,0 +1,391 @@
+{
+  "bus_575B": {
+    "vehicles": 4,
+    "purchase_quote_range_rub": [
+      40800000,
+      59600000
+    ],
+    "added_street_on_detour_km": 1.83,
+    "existing_to_planned_network_km": [
+      126.5,
+      162.3
+    ],
+    "cases": [
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 75,
+        "seats": 180000,
+        "occupancy": 0.3,
+        "boardings": 54000.0,
+        "annual_cost_proxy_rub": 9599166.0,
+        "break_even_rub_boarding": 177.76233333333334
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 75,
+        "seats": 180000,
+        "occupancy": 0.5,
+        "boardings": 90000.0,
+        "annual_cost_proxy_rub": 9599166.0,
+        "break_even_rub_boarding": 106.6574
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 75,
+        "seats": 180000,
+        "occupancy": 0.7,
+        "boardings": 125999.99999999999,
+        "annual_cost_proxy_rub": 9599166.0,
+        "break_even_rub_boarding": 76.18385714285715
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 100,
+        "seats": 180000,
+        "occupancy": 0.3,
+        "boardings": 54000.0,
+        "annual_cost_proxy_rub": 12798887.999999998,
+        "break_even_rub_boarding": 237.0164444444444
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 100,
+        "seats": 180000,
+        "occupancy": 0.5,
+        "boardings": 90000.0,
+        "annual_cost_proxy_rub": 12798887.999999998,
+        "break_even_rub_boarding": 142.20986666666664
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 100,
+        "seats": 180000,
+        "occupancy": 0.7,
+        "boardings": 125999.99999999999,
+        "annual_cost_proxy_rub": 12798887.999999998,
+        "break_even_rub_boarding": 101.57847619047618
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 150,
+        "seats": 180000,
+        "occupancy": 0.3,
+        "boardings": 54000.0,
+        "annual_cost_proxy_rub": 19198332.0,
+        "break_even_rub_boarding": 355.5246666666667
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 150,
+        "seats": 180000,
+        "occupancy": 0.5,
+        "boardings": 90000.0,
+        "annual_cost_proxy_rub": 19198332.0,
+        "break_even_rub_boarding": 213.3148
+      },
+      {
+        "weekdays": 250,
+        "km_oneway": 42.66296,
+        "trips": 3000,
+        "annual_km": 127988.87999999999,
+        "rub_km": 150,
+        "seats": 180000,
+        "occupancy": 0.7,
+        "boardings": 125999.99999999999,
+        "annual_cost_proxy_rub": 19198332.0,
+        "break_even_rub_boarding": 152.3677142857143
+      }
+    ]
+  },
+  "water": [
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.3,
+      "expected_tickets": 5520.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 19749333.333333336,
+      "required_ticket_rub": 3577.7777777777783
+    },
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.5,
+      "expected_tickets": 9200.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 19749333.333333336,
+      "required_ticket_rub": 2146.666666666667
+    },
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.7,
+      "expected_tickets": 12880.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 19749333.333333336,
+      "required_ticket_rub": 1533.3333333333335
+    },
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.3,
+      "expected_tickets": 5520.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 35266666.66666667,
+      "required_ticket_rub": 6388.88888888889
+    },
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.5,
+      "expected_tickets": 9200.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 35266666.66666667,
+      "required_ticket_rub": 3833.333333333334
+    },
+    {
+      "route": "neva",
+      "legs": 368,
+      "offered_tickets": 18400,
+      "occupancy": 0.7,
+      "expected_tickets": 12880.0,
+      "operation_hours": 1410.6666666666667,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 35266666.66666667,
+      "required_ticket_rub": 2738.0952380952385
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.3,
+      "expected_tickets": 22080.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 8586666.666666668,
+      "required_ticket_rub": 388.88888888888897
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.5,
+      "expected_tickets": 36800.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 8586666.666666668,
+      "required_ticket_rub": 233.33333333333337
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.7,
+      "expected_tickets": 51520.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 8586666.666666668,
+      "required_ticket_rub": 166.66666666666669
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.3,
+      "expected_tickets": 22080.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 15333333.333333334,
+      "required_ticket_rub": 694.4444444444445
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.5,
+      "expected_tickets": 36800.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 15333333.333333334,
+      "required_ticket_rub": 416.6666666666667
+    },
+    {
+      "route": "oreshek4",
+      "legs": 1472,
+      "offered_tickets": 73600,
+      "occupancy": 0.7,
+      "expected_tickets": 51520.0,
+      "operation_hours": 613.3333333333334,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 15333333.333333334,
+      "required_ticket_rub": 297.61904761904765
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.3,
+      "expected_tickets": 27600.0,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 10733333.333333332,
+      "required_ticket_rub": 388.88888888888886
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.5,
+      "expected_tickets": 46000.0,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 10733333.333333332,
+      "required_ticket_rub": 233.33333333333331
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.7,
+      "expected_tickets": 64399.99999999999,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 10733333.333333332,
+      "required_ticket_rub": 166.66666666666666
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.3,
+      "expected_tickets": 27600.0,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 19166666.666666664,
+      "required_ticket_rub": 694.4444444444443
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.5,
+      "expected_tickets": 46000.0,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 19166666.666666664,
+      "required_ticket_rub": 416.66666666666663
+    },
+    {
+      "route": "oreshek5",
+      "legs": 1840,
+      "offered_tickets": 92000,
+      "occupancy": 0.7,
+      "expected_tickets": 64399.99999999999,
+      "operation_hours": 766.6666666666666,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 19166666.666666664,
+      "required_ticket_rub": 297.6190476190476
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.3,
+      "expected_tickets": 255.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 3593800.0,
+      "required_ticket_rub": 14093.333333333334
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.5,
+      "expected_tickets": 425.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 3593800.0,
+      "required_ticket_rub": 8456.0
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.7,
+      "expected_tickets": 595.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 14000,
+      "season_vessel_only_rub": 3593800.0,
+      "required_ticket_rub": 6040.0
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.3,
+      "expected_tickets": 255.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 6417500.0,
+      "required_ticket_rub": 25166.666666666668
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.5,
+      "expected_tickets": 425.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 6417500.0,
+      "required_ticket_rub": 15100.0
+    },
+    {
+      "route": "volkhov",
+      "legs": 34,
+      "offered_tickets": 850,
+      "occupancy": 0.7,
+      "expected_tickets": 595.0,
+      "operation_hours": 256.7,
+      "hour_assumption_rub": 25000,
+      "season_vessel_only_rub": 6417500.0,
+      "required_ticket_rub": 10785.714285714286
+    }
+  ],
+  "notes": "Нижняя оценка без подачи, отстоя и инфраструктуры. Две частоты Орешка взаимоисключающие. Волхов — билет туда и обратно. Платёжеспособный спрос не измерен."
+}

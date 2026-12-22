@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-22",
+  "status": "учебный вариант B",
+  "weekday_departures_to_st_petersburg": [
+    67,
+    73
+  ],
+  "capacity_assumed": 60,
+  "places_to_st_petersburg": [
+    4020,
+    4380
+  ],
+  "added_trips_both_ways": 12,
+  "new_residents": 4542,
+  "threshold_m": 500,
+  "within_weighted": 2025.7073720768278,
+  "within_pct": 44.59945777359815,
+  "note": "Вместимость не равна фактическому пассажиропотоку."
+}

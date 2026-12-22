@@ -1,0 +1,41 @@
+{
+  "records": [
+    {
+      "density_id": "low",
+      "school_new": 56,
+      "kg2_new": 136,
+      "school_rub": 60374711.0399999,
+      "kg2_rub": 185021553.60000002,
+      "education_rub": 245396264.64,
+      "teachers_total": 19.956945042429965,
+      "finance_proxy_year_rub": 41995200,
+      "annual_pay_rub": 14559949.102484688,
+      "annual_pit_rub": 1892793.3833230096
+    },
+    {
+      "density_id": "base",
+      "school_new": 60,
+      "kg2_new": 145,
+      "school_rub": 62722774.60384607,
+      "kg2_rub": 196511206.5,
+      "education_rub": 259233981.1038462,
+      "teachers_total": 21.29414869237928,
+      "finance_proxy_year_rub": 44806500,
+      "annual_pay_rub": 15535223.76466994,
+      "annual_pit_rub": 2019579.089407093
+    },
+    {
+      "density_id": "high",
+      "school_new": 63,
+      "kg2_new": 156,
+      "school_rub": 64206282.09046161,
+      "kg2_rub": 210426933.6,
+      "education_rub": 274633215.69046164,
+      "teachers_total": 22.82239135567562,
+      "finance_proxy_year_rub": 48035700,
+      "annual_pay_rub": 16651773.889862634,
+      "annual_pit_rub": 2164730.605682144
+    }
+  ],
+  "change": "full minus plan"
+}

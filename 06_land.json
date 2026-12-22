@@ -1,0 +1,14 @@
+{
+  "zone_area_m2": 1063040.0717522856,
+  "existing_footprint_intersection_sum_m2": 60197.99514638114,
+  "existing_footprint_share_pct": 5.662815235850182,
+  "baseline_residents_in_zones": 389,
+  "existing_uses": "Площадь пересечений с контурами зданий, не объём сноса. В жильё заложен только чистый прирост.",
+  "land_current_rub": null,
+  "land_delta_rub": null,
+  "demolition_cost_rub": null,
+  "site_preparation_rub": null,
+  "full_investment_index": null,
+  "reason": "Нет сопоставимых цен до и после, кадастровой привязки проектных участков, локальной модели и перечня сноса. Для INV нет нормированной пространственной оценки.",
+  "area_increment_100rub_m2_if_uniform_rub": 106304007.17522857
+}
