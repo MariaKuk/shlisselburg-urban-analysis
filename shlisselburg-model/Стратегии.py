@@ -1,4 +1,4 @@
-"""Проверка стратегий Шлиссельбурга. Python 3.12, pyproj и shapely >=2.1.
+"""Проверка стратегий Шлиссельбурга. Python 3.12, pyproj и shapely >=2.0.
 python Стратегии.py <каталог с исходным landuse.geojson и папками Сервисы и Сценарий> <путь к model-and-gis.zip>
 Без аргументов оба источника ищутся в папке Рабочие. Вывод в JSON.
 """
@@ -7,7 +7,7 @@ import math, json, zipfile, hashlib, csv, io, sys
 from pyproj import Transformer
 from shapely.geometry import shape
 import shapely as sh
-from shapely import transform
+from shapely.ops import transform
 
 base=Path(__file__).resolve().parent/'Рабочие'
 root=Path(sys.argv[1]) if len(sys.argv)>1 else base
@@ -15,7 +15,7 @@ archive=Path(sys.argv[2]) if len(sys.argv)>2 else base/'model-and-gis.zip'
 def checked(f,h):
     if hashlib.sha256(f.read_bytes()).hexdigest()!=h:
         raise ValueError(f'Другая редакция {f.name}')
-checked(archive,'516170efa40c287958d5d670c2deee39ad0414ef8b5a687e0124be4a35834367')
+checked(archive,'0123ec31fd98ec86a929ae7f045e1284badcb558b86c500c675349b898d6f7aa')
 digests={
 'landuse':'468d9a1e63e43caeb5736726239f6225669fec4594a571c2ae648be69ac07895',
 'Сценарий/landuse':'b54bc95c1fd48538ff840053b81367b1c50bf4762a23a6a6e01ea53cb65f8d2a',
@@ -31,7 +31,7 @@ def sites(name):
     checked(f,digests[name])
     data=json.loads(f.read_text('utf-8-sig'))
     assert data.get('crs',{}).get('properties',{}).get('name','CRS84').endswith(('CRS84','4326'))
-    return [transform(shape(t['geometry']),metric,interleaved=False) for t in data['features']]
+    return [transform(metric,shape(t['geometry'])) for t in data['features']]
 with zipfile.ZipFile(archive) as z:
     def rows(name,sep=','):
         return list(csv.DictReader(io.StringIO(z.read(name).decode('utf-8-sig')),delimiter=sep))
@@ -77,23 +77,26 @@ assert math.isclose(sum(before.values()),sum(after.values()))
 balance={k:{'base':before.get(k,0),'plan':after.get(k,0),'delta':after.get(k,0)-before.get(k,0)} for k in sorted(set(before)|set(after))}
 out={'extent_ha':extent.area/10000,'conflict_ha':conflict.area/10000,'comparable_ha':sum(before.values()),'balance_ha':balance,'changes_ha':changed}
 out['business_share_pct']=100*balance[biz]['delta']/(balance[biz]['delta']+balance[rec]['delta'])
-camps=sites('Сценарий/camp')
-sites_sw=[i for i,g in enumerate(plan)if any(g.contains(pt)for pt in camps)]
-assert {props[i]['fid'] for i in sites_sw}=={84,85,86}
-assert all(props[i][typ]==rec for i in sites_sw)
-sw=union(plan[i] for i in sites_sw).difference(conflict)
-out['southwest']={'area_ha':sw.area/10000,'former_industrial_ha':sum(sw.intersection(old[i]).area for i in tree.query(sw) if orig[i][typ]==ind)/10000,'camp_points':len(camps)}
-port,=sites('Сценарий/port')
-out['port_ha']=port.area/10000
-out['port_recreation_ha']=port.intersection(areas[rec]).area/10000
-def nearest(t,places):
-    return min(math.hypot(num(t['x'])-p.x,num(t['y'])-p.y) for p in places)
-def mean(q,places):return math.fsum(weight(t)*nearest(t,places) for t in q)/pop(q)
-for name in ['library','sport_centre']:
-    first=sites('Сервисы/'+name)
-    both=first+sites('Сценарий/'+name)
-    assert all(g.geom_type=='Point' for g in both)
-    out[name]=dict(base_m=mean(homes,first),base_count=len(first),plan_count=len(both),fixed_population_m=mean(homes,both),new_residents_m=mean(added,both),plan_m=mean(pts,both))
+if "--core-only" in sys.argv[3:]:
+    out["skipped"]=["camp","port","library","sport_centre"]
+else:
+    camps=sites('Сценарий/camp')
+    sites_sw=[i for i,g in enumerate(plan)if any(g.contains(pt)for pt in camps)]
+    assert {props[i]['fid'] for i in sites_sw}=={84,85,86}
+    assert all(props[i][typ]==rec for i in sites_sw)
+    sw=union(plan[i] for i in sites_sw).difference(conflict)
+    out['southwest']={'area_ha':sw.area/10000,'former_industrial_ha':sum(sw.intersection(old[i]).area for i in tree.query(sw) if orig[i][typ]==ind)/10000,'camp_points':len(camps)}
+    port,=sites('Сценарий/port')
+    out['port_ha']=port.area/10000
+    out['port_recreation_ha']=port.intersection(areas[rec]).area/10000
+    def nearest(t,places):
+        return min(math.hypot(num(t['x'])-p.x,num(t['y'])-p.y) for p in places)
+    def mean(q,places):return math.fsum(weight(t)*nearest(t,places) for t in q)/pop(q)
+    for name in ['library','sport_centre']:
+        first=sites('Сервисы/'+name)
+        both=first+sites('Сценарий/'+name)
+        assert all(g.geom_type=='Point' for g in both)
+        out[name]=dict(base_m=mean(homes,first),base_count=len(first),plan_count=len(both),fixed_population_m=mean(homes,both),new_residents_m=mean(added,both),plan_m=mean(pts,both))
 assert math.isclose(pop(stop),4542)
 orig={t['oid']:t for t in early if t['origin']=='zone'}
 assert len(orig)==len(stop)==len(set(t['oid'] for t in stop))
