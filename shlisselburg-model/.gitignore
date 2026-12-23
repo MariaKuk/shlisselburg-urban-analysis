@@ -1,0 +1,8 @@
+Рабочие/
+Urbanomy/Данные/
+Urbanomy/Факторы.csv
+Urbanomy/Повторный расчёт/
+__pycache__/
+*.pyc
+.venv/
+*.zip

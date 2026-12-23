@@ -1,0 +1,41 @@
+{
+  "sha256": {
+    "Шлиссельбург.gpkg": "6d8e419f83a5f7d740eb22e5e3a60316c22a470b06e6f0371a35955f169943bc",
+    "urbanomy_qgis_portable_0.3.3.zip": "b6fc2973a7e028778fd3c4e5a85a9edd7486e81b0126d232b8c861ca168cb8a7",
+    "blocksnet-1.0.0a9-py3-none-any.whl": "512cdbe1cd1a56f76960a8d7db8045212ceef1e14f274cc9b00a9f7ae1856df7",
+    "landuse.geojson": "468d9a1e63e43caeb5736726239f6225669fec4594a571c2ae648be69ac07895",
+    "roads.geojson": "156093630d534fe7e11a25f3c93e435af691f9f375f727e28f6805dc9f3bac30",
+    "Сценарий/landuse.geojson": "b54bc95c1fd48538ff840053b81367b1c50bf4762a23a6a6e01ea53cb65f8d2a",
+    "Сценарий/roads.geojson": "55c8eafdf9ed792b96719c145b069931a7e488c0920bd46eee6b42f716ae7a76"
+  },
+  "model": "a39448f9521fc533f86594f541962d0780a35439b4bbd5a443f23dbb5ba530b0",
+  "script": "3e0490aaee23597fb3511cc7045a46b6da3e1e3ebfd25913ad44933ebd5d5748",
+  "python": "3.12.8",
+  "packages": {
+    "pyogrio": "0.13.0",
+    "pyproj": "3.8.0",
+    "catboost": "1.2.10",
+    "scipy": "1.17.1",
+    "libpysal": "4.14.1",
+    "pandas": "2.3.3",
+    "geopandas": "1.2.0",
+    "shapely": "2.1.2",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.2.6",
+    "matplotlib": "3.11.2"
+  },
+  "network": {
+    "max_share": 0.14175093503550082,
+    "base": {
+      "parts": 332,
+      "km": 126.0038183767681,
+      "used_km": 70.46738381588794
+    },
+    "extended": {
+      "parts": 329,
+      "km": 176.2142713444965,
+      "used_km": 124.69692706700778
+    },
+    "floors": 3.2409350049268637
+  }
+}
